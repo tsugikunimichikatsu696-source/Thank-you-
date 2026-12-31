@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b18">
+<title>THE PEOPLE WHO MADE IT — 2027</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+:root{--bg:#090b18;--ink:#f5f2eb;--muted:#9b9daf;--line:rgba(255,255,255,.13);--lime:#d6ff67}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(circle at 15% 15%,#28214b 0,transparent 34%),radial-gradient(circle at 90% 65%,#123b43 0,transparent 30%),linear-gradient(135deg,#090b18,#101426 60%,#090b18)}
+.noise{position:fixed;inset:0;pointer-events:none;opacity:.045;z-index:5;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E")}
+nav{height:74px;display:flex;align-items:center;justify-content:space-between;padding:0 7vw;border-bottom:1px solid var(--line);font:11px 'DM Mono',monospace;letter-spacing:.16em;color:#b8bbca}
+.brand{color:var(--lime);font-weight:500}.nav-right{opacity:.7}
+.hero{min-height:82vh;padding:90px 9vw 70px;display:flex;flex-direction:column;justify-content:center;position:relative}
+.eyebrow{font:11px 'DM Mono',monospace;letter-spacing:.2em;color:var(--lime);text-transform:uppercase;display:flex;gap:12px;align-items:center}
+.eyebrow:before{content:"";width:34px;height:1px;background:var(--lime)}
+h1{font-size:clamp(3.3rem,9.6vw,9.2rem);line-height:.88;letter-spacing:-.085em;margin:32px 0 26px;max-width:1050px;font-weight:800}
+h1 em{font-family:'Playfair Display',serif;font-weight:600;color:var(--lime);letter-spacing:-.06em}
+.hero-sub{font-size:clamp(14px,1.5vw,18px);color:#b5b8c8;max-width:480px;line-height:1.8}
+.hero-bottom{display:flex;justify-content:space-between;align-items:end;margin-top:64px;max-width:850px}
+.scroll{font:10px 'DM Mono',monospace;letter-spacing:.16em;color:#888da2}
+.orbit{width:130px;height:130px;border:1px solid #ffffff26;border-radius:50%;display:grid;place-items:center;position:relative;animation:spin 18s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #d6ff6755;border-radius:50%;inset:13px}.orbit:after{inset:31px;border-color:#fff3}
+.orbit span{font:10px 'DM Mono',monospace;color:var(--lime);letter-spacing:.1em;animation:spin 18s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.section{padding:85px 9vw 110px}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:35px;gap:20px}
+.kicker{font:10px 'DM Mono',monospace;letter-spacing:.2em;color:var(--lime)}
+h2{font-size:clamp(2rem,5vw,4.5rem);letter-spacing:-.07em;margin:12px 0 0;line-height:1}
+.section-note{font:10px 'DM Mono',monospace;color:#858a9e;max-width:180px;line-height:1.8;text-align:right}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.person{min-height:300px;position:relative;overflow:hidden;border:1px solid var(--line);padding:30px;isolation:isolate;transition:transform .4s,border-color .4s}
+.person:hover{transform:translateY(-6px);border-color:#ffffff55}
+.person:before{content:"";position:absolute;inset:0;z-index:-2;opacity:.95}
+.person:after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;right:-75px;bottom:-120px;z-index:-1;filter:blur(1px);opacity:.65;transition:transform .5s}
+.person:hover:after{transform:scale(1.25) translate(-12px,-15px)}
+.person .num{font:10px 'DM Mono',monospace;letter-spacing:.16em;color:#ffffff90}
+.person h3{font-size:clamp(1.9rem,4vw,3.2rem);letter-spacing:-.07em;margin:54px 0 8px;line-height:.95}
+.person .alias{font:11px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;opacity:.65}
+.person p{max-width:340px;line-height:1.7;font-size:13px;color:#e0e2e9;margin:22px 0 0}
+.person .symbol{position:absolute;right:25px;top:24px;font-size:42px;opacity:.8}
+.person .tag{position:absolute;right:26px;bottom:25px;font:9px 'DM Mono',monospace;letter-spacing:.13em;opacity:.7}
+.ash:before{background:linear-gradient(135deg,#201b39,#503d73 55%,#161426)}.ash:after{background:#d5a9ff}
+.bhavya:before{background:linear-gradient(135deg,#3b193d,#9a477e 55%,#29182f)}.bhavya:after{background:#ffb6e2}
+.aryan:before{background:linear-gradient(135deg,#102d34,#1b6870 55%,#10202b)}.aryan:after{background:#67f4d2}
+.shreyam:before{background:linear-gradient(135deg,#171b20,#414b55 55%,#11151a)}.shreyam:after{background:#c6d8e8}
+.amartya:before{background:linear-gradient(135deg,#172238,#354e7b 55%,#111a2d)}.amartya:after{background:#8eafff}
+.zenn:before{background:linear-gradient(135deg,#352025,#713c46 55%,#20151c)}.zenn:after{background:#ff9a91}
+.manifesto{padding:105px 9vw 120px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(110deg,#d6ff67 0%,#b7ed7c 42%,#8bd8c6 100%);color:#101522;position:relative;overflow:hidden}
+.manifesto:after{content:"✳";position:absolute;font-size:330px;right:5vw;top:-110px;opacity:.09;transform:rotate(18deg)}
+.manifesto small{font:10px 'DM Mono',monospace;letter-spacing:.2em}
+.manifesto blockquote{font:clamp(2.4rem,7vw,6.7rem)/1.05 'Playfair Display',serif;letter-spacing:-.06em;max-width:1000px;margin:34px 0 30px}
+.manifesto blockquote em{font-weight:700}
+.manifesto .sign{font:11px 'DM Mono',monospace;letter-spacing:.18em}
+.closing{padding:110px 9vw 90px;text-align:center}
+.closing .star{font-size:28px;color:var(--lime);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.25);text-shadow:0 0 25px var(--lime)}}
+.closing h2{font-size:clamp(2.8rem,8vw,7rem);margin:25px auto;max-width:850px}
+.closing p{color:#aeb2c2;line-height:1.8;font-size:14px;max-width:500px;margin:0 auto}
+footer{border-top:1px solid var(--line);padding:24px 7vw;display:flex;justify-content:space-between;gap:15px;color:#777d91;font:9px 'DM Mono',monospace;letter-spacing:.13em}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:700px){nav{padding:0 22px;height:62px}.hero{padding:75px 25px 55px;min-height:80vh}.hero-bottom{margin-top:50px}.orbit{width:92px;height:92px}.section{padding:70px 20px 80px}.people{grid-template-columns:1fr}.person{min-height:270px;padding:25px}.person h3{margin-top:48px}.section-head{align-items:start;flex-direction:column}.section-note{text-align:left}.manifesto{padding:85px 24px}.manifesto:after{font-size:200px;right:-20px;top:-55px}.closing{padding:85px 24px}footer{padding:20px;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="noise"></div>
+<nav><div class="brand">ISHAN'S ARCHIVE / 2027</div><div class="nav-right">A LITTLE NOTE TO MY PEOPLE</div></nav>
+<header class="hero">
+ <div class="eyebrow reveal">A new chapter · 2027</div>
+ <h1 class="reveal">Some people<br>make life feel<br><em>less ordinary.</em></h1>
+ <p class="hero-sub reveal">A small corner of the internet for the people who added their own colour, chaos, laughter and memories to my days.</p>
+ <div class="hero-bottom reveal"><div class="scroll">SCROLL TO MEET THE CREW<br>↓ ↓ ↓</div><div class="orbit"><span>GOOD PEOPLE · GOOD TIMES</span></div></div>
+</header>
+<section class="section">
+ <div class="section-head reveal"><div><div class="kicker">THE CAST / 001—006</div><h2>Different people.<br>One story.</h2></div><div class="section-note">SIX NAMES.<br>COUNTLESS MEMORIES.<br>ONE FRIENDSHIP FILE.</div></div>
+ <div class="people">
+  <article class="person ash reveal"><div class="num">01 / THE ENERGY</div><div class="symbol">✦</div><h3>Ash Paglu</h3><div class="alias">Brother · Ash</div><p>For the laughs, the random moments and the kind of presence that makes an ordinary day memorable.</p><div class="tag">PURPLE FREQUENCY</div></article>
+  <article class="person bhavya reveal"><div class="num">02 / THE SPARK</div><div class="symbol">✿</div><h3>Choti Don</h3><div class="alias">Bhavya</div><p>Small name, big personality. A reminder that the best memories often come from the most unexpected moments.</p><div class="tag">PINK STATIC</div></article>
+  <article class="person aryan reveal"><div class="num">03 / THE CHAOS</div><div class="symbol">⌁</div><h3>Mucchar Badmosh</h3><div class="alias">Aryan</div><p>For the madness, the jokes and all those moments that probably make sense only to us.</p><div class="tag">WILD SIGNAL</div></article>
+  <article class="person shreyam reveal"><div class="num">04 / THE CLASSIC</div><div class="symbol">◈</div><h3>Black Mamba</h3><div class="alias">Shreyam</div><p>Quietly iconic, always part of the picture. Some friendships don't need a big explanation.</p><div class="tag">MIDNIGHT MODE</div></article>
+  <article class="person amartya reveal"><div class="num">05 / THE MYSTERY</div><div class="symbol">✧</div><h3>n̈øir paglu</h3><div class="alias">Amartya</div><p>A little unpredictable, a little different — and that's exactly what makes the memories memorable.</p><div class="tag">BLUE HOUR</div></article>
+  <article class="person zenn reveal"><div class="num">06 / THE REMINDER</div><div class="symbol">☼</div><h3>Zenn</h3><div class="alias">A friend, always</div><p>Because every chapter has people who leave a mark, and every connection deserves honesty and respect.</p><div class="tag">AFTERGLOW</div></article>
+ </div>
+</section>
+<section class="manifesto">
+ <small class="reveal">A LINE FROM ME / NO. 01</small>
+ <blockquote class="reveal">“Friends matter <em>a lot</em> to me.”</blockquote>
+ <div class="sign reveal">— ISHAN</div>
+</section>
+<section class="closing">
+ <div class="star reveal">✳</div>
+ <h2 class="reveal">Here's to the<br><em style="font-family:'Playfair Display',serif;color:var(--lime)">next chapters.</em></h2>
+ <p class="reveal">New year, new memories, more stories to tell. Different personalities, different bonds — and a place for all of you in this little collection.</p>
+</section>
+<footer><span>MADE WITH APPRECIATION · 2027</span><span>FROM ISHAN, WITH RESPECT & GOOD VIBES</span></footer>
+<script>
+const items=document.querySelectorAll('.reveal');
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}),{threshold:.12});
+items.forEach(el=>observer.observe(el));
+</script>
+</body></html>
